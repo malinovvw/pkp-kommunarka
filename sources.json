@@ -1,0 +1,25 @@
+{
+  "verified": "2026-12-16",
+  "source": "https://yandex.ru/maps/org/pkp/80601410651/",
+  "name": "ПКП",
+  "address": "Москва, Коммунарка, ул. Александры Монаховой, 96, корп. 2",
+  "phone": "+7 (495) 668-87-36",
+  "hours": "Пн–Сб 08:00–23:00; Вс 09:00–23:00",
+  "confirmedFeatures": [
+    "Пиццерия",
+    "Кафе",
+    "Еда навынос"
+  ],
+  "photos": [
+    {
+      "file": "photo-1.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/9761215/2a0000018c11d52d526164c68587355a5871/XXL_height"
+    },
+    {
+      "file": "photo-2.webp",
+      "source": "https://avatars.mds.yandex.net/get-altay/17021023/2a0000019aff519d69b700957093ad4e3e2e/XXL_height"
+    }
+  ],
+  "logo": "https://avatars.mds.yandex.net/get-altay/1348156/2a00000166767492ea8364d93b38ccc760ed/S",
+  "notes": "Only confirmed Yandex Maps facts. No unverified prices or review quotations. Original My Ryadom and first batch unchanged."
+}
